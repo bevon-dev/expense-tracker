@@ -2,7 +2,7 @@
 
 A web app to track daily expenses in Kenyan Shillings.
 
-**Live Demo:** https://github.com/bevon-dev/expense-tracker/
+**Live Demo:** https://bevon-dev.github.io/expense-tracker/
 
 ## Features
 - Add expenses with name, amount, and category
